@@ -1,20 +1,12 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
-</div>
+# Smart Solar Landing Page
 
-# Run and deploy your AI Studio app
+Esta es una landing page diseñada para promocionar soluciones solares inteligentes. El sitio presenta información sobre productos, beneficios de la energía solar y fomenta el contacto con potenciales clientes interesados en energías renovables.
 
-This contains everything you need to run your app locally.
+## Características
 
-View your app in AI Studio: https://ai.studio/apps/drive/14aJOQHzlke1MsChnREFmtntjQ4hbOchL
-
-## Run Locally
-
-**Prerequisites:**  Node.js
+- Diseño moderno y responsivo
+- Sección de productos y servicios solares
+- Información sobre ventajas de la energía solar
+- Formulario de contacto para consultas
 
 
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
